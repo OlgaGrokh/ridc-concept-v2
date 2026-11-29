@@ -721,8 +721,9 @@ html body #hero .fx .fxp{background:transparent!important;box-shadow:none!import
 /* the external services plaque: light, a faint dot pattern fading in from the right */
 .ksv__i{position:relative;overflow:hidden;background:linear-gradient(115deg,#D6EFEA 0%,#C3E2E4 48%,#AFCEDF 100%)!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1px rgba(14,156,147,.2)}
 .ksv__i::after{content:"";position:absolute;inset:0 0 0 auto;width:46%;pointer-events:none;
- background:radial-gradient(circle,rgba(96,206,176,.95) 1.5px,rgba(96,206,176,0) 2.1px) 0 0/12px 12px;
- -webkit-mask-image:linear-gradient(90deg,transparent,#000 70%);mask-image:linear-gradient(90deg,transparent,#000 70%)}
+ /* dots in exactly the plaque's colour where the pattern starts (#C1E0E3), carried unchanged to the edge;
+    they surface as the background deepens into blue */
+ background:radial-gradient(circle,#C1E0E3 1.5px,rgba(193,224,227,0) 2.1px) 0 0/12px 12px}
 .ksv__i>*{position:relative;z-index:1}
 .ksv__i:hover,.ksv__i:focus-visible{box-shadow:inset 0 0 0 1px rgba(14,156,147,.3),0 18px 36px -24px rgba(11,74,112,.45)!important}
 .ksv__t small{color:var(--teal)!important}
