@@ -711,6 +711,39 @@ html body .hdr.hdr.open{background:rgba(255,255,255,.94)!important}
 html body .fx .fxp{background:linear-gradient(180deg,rgba(255,255,255,.14) 0%,rgba(255,255,255,0) 55%),linear-gradient(115deg,rgba(23,160,150,.82) 0%,rgba(14,135,139,.78) 55%,rgba(11,111,120,.74) 100%)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3),inset 0 1px 0 rgba(255,255,255,.3)!important}
 html body .fx .fxp .fxp__ar{color:#0E9C93}
 </style><style data-help4>@media(min-width:761px){.u7__g--a>.u7t,.u7__g--a>.u7t:nth-child(1),.u7__g--a>.u7t:nth-child(2){grid-column:span 6!important}}</style><style data-nav-nowrap>.hdr .nav a{white-space:nowrap}</style><style data-form-focus>#modal .form :is(input,textarea):focus,#modal .form :is(input,textarea):focus-visible{outline:none}</style><style id="h1-v3">#hero.hero--v2 .htext{max-width:min(50vw,720px)}#hero.hero--v2 h1{font-size:calc(clamp(16px,1.3vw,20px)*2.78);line-height:1.06;letter-spacing:-.025em;text-transform:none;margin:0 0 24px;max-width:10em}#hero.hero--v2 .lead{font-size:clamp(16px,1.3vw,20px)}@media(max-width:759px){#hero.hero--v2 .htext{max-width:none}#hero.hero--v2 h1{font-size:30px;margin:0 0 16px}}</style>
+<style id="layout-v2b">
+/* hero: the rate plaque stays where it is on v2; the Nifty 50 slide keeps the plaque's own translucent
+   background (no turquoise fill), only the content changes; the white arrow button leads to Nifty 50 */
+html body #hero .fx .fxp{background:transparent!important;box-shadow:none!important}
+/* services: in its usual place, no overlap with the hero (Olga: it hid part of India); grey tiles; the dot icons brighter */
+.u7t:hover,.u7t:focus-visible{box-shadow:none!important;transform:none!important}
+.u7t .ic circle:not(.lit){fill:rgba(14,156,147,.5)}
+/* backgrounds swapped (Olga 30.11): the plaque takes the soft turquoise gradient, the events card the light mint */
+/* the external services plaque: soft turquoise gradient, white text */
+.ksv__i{position:relative;overflow:hidden;background:radial-gradient(70% 90% at 78% 22%,rgba(72,214,192,.30) 0%,rgba(72,214,192,0) 70%),linear-gradient(128deg,#19A698 0%,#108D8A 36%,#0D7183 68%,#12587C 100%)!important;color:#fff!important;box-shadow:none}
+.ksv__i::before{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.ksv__i>*{position:relative;z-index:1}
+.ksv__i:hover,.ksv__i:focus-visible{box-shadow:0 18px 36px -24px rgba(11,74,112,.55)!important}
+.ksv__ar{background:#fff!important;color:var(--teal)!important}
+/* events: the light mint background, dark text like the news */
+.evn.panel{background:linear-gradient(115deg,#DDF2EE 0%,#D2EBEA 50%,#D3E9EB 100%)!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1px rgba(14,156,147,.2)}
+.evn h2{color:var(--ink)!important}
+.evn .evlist2.evq{border-top:1.5px solid var(--ink)!important}
+.evn .evlist2.evq li{border-bottom:1px solid rgba(10,31,68,.14)!important}
+.evn .evq a{color:var(--ink)!important}
+.evn .evq time b{color:var(--ink)!important}
+.evn .evq time span,.evn .evq p{color:var(--mute)!important}
+.evn .evq .ar{background:#fff!important;color:var(--ink)!important}
+.evn .evq a:hover .ar{background:var(--teal)!important;color:#fff!important}
+.evn .evn__all{background:transparent!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1.5px var(--ink)!important}
+/* no impulses on the events card for now (Olga 30.11). To bring them back, replace this rule with:
+   body .evn .ip[data-t="0"]{--c:52,132,214!important}   (blue, Russia)
+   body .evn .ip[data-t="1"]{--c:232,132,60!important}   (orange, India)
+   .evn .evthr path{stroke:rgba(14,110,130,.22)!important}
+   Snapshot of that state: drafts/v3-glass/snapshots/v2-index-b-2026-11-30-events-light-with-impulses.html,
+   ridc-concept-v2 commit 5e519fd. */
+.evn .ipf,.evn .evthr{display:none!important}
+</style>
 </head><body>
 <header class="hdr sc" id="hdr"><a class="logo v2l" href="#" aria-label="Российско-Индийский деловой Совет"><picture><source srcset="img/logo/ridc-logo-static.svg" media="(prefers-reduced-motion: reduce)"><img src="img/logo/ridc-logo-anim.svg" alt="Российско-Индийский деловой Совет" width="217" height="60"></picture></a>
  <nav class="nav"><div class="dd"><a href="about.html">О Совете<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd__m"><a href="about.html#lead">Председатель</a><a href="about.html#board">Правление</a><a href="about.html#committees">Профильные комитеты</a><a href="about.html#charter">Положение</a><a href="about.html#contacts">Контакты</a></div></div><div class="dd" data-help><a href="index.html#about">Помощь бизнесу<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.5 4l2.5 2.5L7.5 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><div class="dd__m"><a href="https://sber.bank.in/ru/bank-services/nahodite-biznes-partnyorov-v-indii" target="_blank" rel="noopener">Поиск бизнес-партнёров</a><a href="#inv" data-modal="inv">Инвестиции</a><a href="https://sber.bank.in/ru/media?tab=digest" target="_blank" rel="noopener">Аналитика рынка</a><a href="https://platform.rabota.ru/" target="_blank" rel="noopener">Зарубежные кадры</a></div></div><div class="dd"><a href="events.html">Мероприятия</a></div><div class="dd" data-newsnav><a href="news.html">Новости</a></div></nav>
