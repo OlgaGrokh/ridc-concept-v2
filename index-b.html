@@ -736,10 +736,13 @@ html body #hero .fx .fxp{background:transparent!important;box-shadow:none!import
 .evn .evq .ar{background:#fff!important;color:var(--ink)!important}
 .evn .evq a:hover .ar{background:var(--teal)!important;color:#fff!important}
 .evn .evn__all{background:transparent!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1.5px var(--ink)!important}
-/* the impulses stay, in deeper tones so both colours read on the light card */
-body .evn .ip[data-t="0"]{--c:52,132,214!important}
-body .evn .ip[data-t="1"]{--c:232,132,60!important}
-.evn .evthr path{stroke:rgba(14,110,130,.22)!important}
+/* no impulses on the events card for now (Olga 30.11). To bring them back, replace this rule with:
+   body .evn .ip[data-t="0"]{--c:52,132,214!important}   (blue, Russia)
+   body .evn .ip[data-t="1"]{--c:232,132,60!important}   (orange, India)
+   .evn .evthr path{stroke:rgba(14,110,130,.22)!important}
+   Snapshot of that state: drafts/v3-glass/snapshots/v2-index-b-2026-11-30-events-light-with-impulses.html,
+   ridc-concept-v2 commit 5e519fd. */
+.evn .ipf,.evn .evthr{display:none!important}
 </style>
 <meta name="robots" content="noindex">
 </head><body>
