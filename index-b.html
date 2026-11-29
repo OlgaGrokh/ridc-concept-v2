@@ -719,20 +719,22 @@ html body #hero .fx .fxp{background:transparent!important;box-shadow:none!import
 .u7t:hover,.u7t:focus-visible{box-shadow:none!important;transform:none!important}
 .u7t .ic circle:not(.lit){fill:rgba(14,156,147,.5)}
 /* the external services plaque: light, a faint dot pattern fading in from the right */
-.ksv__i{position:relative;overflow:hidden;background:linear-gradient(115deg,#D6EFEA 0%,#C3E2E4 48%,#AFCEDF 100%)!important;color:var(--ink)!important;box-shadow:inset 0 0 0 1px rgba(14,156,147,.2)}
+.ksv__i{position:relative;overflow:hidden;background:linear-gradient(115deg,#D6EFEA 0%,#C3E2E4 48%,#AFCEDF 100%)!important;color:var(--ink)!important;box-shadow:none}
+/* the border is drawn above the dots, so no dot breaks it */
+.ksv__i::before{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(14,156,147,.2)}
+.ksv__i:hover::before,.ksv__i:focus-visible::before{box-shadow:inset 0 0 0 1px rgba(14,156,147,.3)}
 .ksv__i::after{content:"";position:absolute;inset:0 0 0 auto;width:46%;pointer-events:none;
  /* dots in exactly the plaque's colour where the pattern starts (#C1E0E3), carried unchanged to the edge;
     they surface as the background deepens into blue */
  background:radial-gradient(circle,#C1E0E3 1.5px,rgba(193,224,227,0) 2.1px) 0 0/12px 12px}
 .ksv__i>*{position:relative;z-index:1}
-.ksv__i:hover,.ksv__i:focus-visible{box-shadow:inset 0 0 0 1px rgba(14,156,147,.3),0 18px 36px -24px rgba(11,74,112,.45)!important}
+.ksv__i:hover,.ksv__i:focus-visible{box-shadow:0 18px 36px -24px rgba(11,74,112,.45)!important}
 .ksv__t small{color:var(--teal)!important}
 .ksv__t b{color:var(--ink)!important}
 .ksv__tags i{color:var(--ink)!important;background:rgba(255,255,255,.8)!important;box-shadow:inset 0 0 0 1px rgba(10,31,68,.12)!important}
 .ksv__ar{background:var(--teal)!important;color:#fff!important}
-/* events: the soft turquoise gradient with a little blue; the impulse threads quieter */
+/* events: the soft turquoise gradient with a little blue */
 .evn.panel{background:radial-gradient(70% 90% at 78% 22%,rgba(72,214,192,.30) 0%,rgba(72,214,192,0) 70%),linear-gradient(128deg,#19A698 0%,#108D8A 36%,#0D7183 68%,#12587C 100%)!important}
-.evn .evthr{opacity:.55}
 </style>
 <meta name="robots" content="noindex">
 </head><body>
@@ -1157,5 +1159,4 @@ return{mount:mount}})();
  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="#"]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||a.hasAttribute('data-modal'))return;
   var u;try{u=new URL(a.getAttribute('href'),location.href)}catch(x){return}if(u.pathname!==location.pathname||u.search!==location.search||u.hash.length<2)return;
   var t=document.getElementById(decodeURIComponent(u.hash.slice(1)));if(!t)return;e.preventDefault();go(t,u.hash)});
-})();</script><script data-mopen>(function(){try{var q=new URLSearchParams(location.search),m=q.get('m');if(!m)return;q.delete('m');history.replaceState(history.state,'',location.pathname+(q.toString()?'?'+q:'')+location.hash);var a=document.querySelector('[data-modal="'+m+'"]');if(a)setTimeout(function(){a.click()},350)}catch(e){}})();</script><script data-dd-fix>(()=>{document.querySelectorAll('.nav .dd').forEach(d=>d.addEventListener('mouseenter',()=>{const a=document.activeElement,o=a&&a.closest&&a.closest('.dd');if(o&&o!==d)a.blur();}));document.addEventListener('click',e=>{const a=e.target.closest('.nav .dd a');if(a&&e.detail)setTimeout(()=>a.blur(),0);});})();</script><script>(function(){document.querySelectorAll('.evn .ip').forEach(function(p,i){var l=parseFloat(p.style.left)||0;if(l<60||i%2)p.remove()})})();</script>
-</body></html>
+})();</script><script data-mopen>(function(){try{var q=new URLSearchParams(location.search),m=q.get('m');if(!m)return;q.delete('m');history.replaceState(history.state,'',location.pathname+(q.toString()?'?'+q:'')+location.hash);var a=document.querySelector('[data-modal="'+m+'"]');if(a)setTimeout(function(){a.click()},350)}catch(e){}})();</script><script data-dd-fix>(()=>{document.querySelectorAll('.nav .dd').forEach(d=>d.addEventListener('mouseenter',()=>{const a=document.activeElement,o=a&&a.closest&&a.closest('.dd');if(o&&o!==d)a.blur();}));document.addEventListener('click',e=>{const a=e.target.closest('.nav .dd a');if(a&&e.detail)setTimeout(()=>a.blur(),0);});})();</script></body></html>
